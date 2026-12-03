@@ -1,5 +1,11 @@
 # Decay
 
+<!-- visual:start -->
+<p align="center">
+  <img src="assets/readme/card.svg" alt="app-decay — Notes with a life — they fire for a set number of days before you can act on them, grow with attention, and compost into a soil you can still search." width="100%">
+</p>
+<!-- visual:end -->
+
 Notes with a life. They **fire** for a set number of days before you can act on them, they grow with
 attention, and when they are neglected they **compost** into a soil you can still search.
 
